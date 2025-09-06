@@ -189,7 +189,7 @@ public class ExportPDF {
             bot5.setPaddingBottom(3f);
             bottom_table.addCell(bot5);
 
-            PdfPCell bot6 = new PdfPCell(new Phrase("Nguyễn Thị Hồng Anh", vn));
+            PdfPCell bot6 = new PdfPCell(new Phrase("Phan Nguyệt Minh", vn));
             bot6.setBorderWidth(0);
             bot6.setPaddingTop(20f);
             bot6.setPaddingBottom(3f);
